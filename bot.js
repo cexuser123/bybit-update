@@ -13,8 +13,8 @@ const https = require('https');
 const crypto = require('crypto');
 
 // ====== CONFIG — put your keys here ======
-const API_KEY = 'FraXj4XKgEkAM9bcjh';
-const API_SECRET = 'Qvxe3OIdY6QyN2VL3fhV1gHhVVmOmznOWRpb';
+const API_KEY = 'WJxKPrziQvFl6MzL3z';
+const API_SECRET = 'svgzrVpGhZz4UBOBDvoNudpr1fUV7wnnIkK3';
 const TESTNET = false;
 const ACCOUNT_TYPE = 'UNIFIED'; // UNIFIED | CONTRACT
 const DEFAULT_COIN = 'USDT';
